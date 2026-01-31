@@ -1,0 +1,164 @@
+@media screen and (max-width:480px ){
+  /*header area start  */
+.major-container{   
+ width: 100%;
+ height: 130px;
+ 
+}
+.company-logo{
+  max-width: 95%;
+  height: 130px;
+}
+.brack{
+  max-width: 95%;
+  height: 130px;
+  padding-left: 5px;
+  column-gap: 0px;
+}
+.find{
+  width: 150px;
+}
+.bars-cating{
+  display: block;
+  padding: 2px 0px;
+  order: 2;
+}
+.fa-bars{
+  font-size: 23px;
+}
+input{
+  width: 100%;
+  order: 1;
+  margin-right: 10px;
+}
+/* section 1 stert now*/
+.section-1{
+  width: 100%;
+  height: 550px;
+}
+.small-container{
+  max-width: 95%;
+  height: 550px;
+  display: flex;
+  flex-direction: column;
+}
+.left-sps-content {
+    width: 95%;
+    left: 10px;
+    padding: 30px 0;
+    height: 250px;
+}
+.right-computer-iamg {
+    right: 11.3px;
+    width: 98%;
+    height: 300px;
+}
+ h1 {
+  font-size: 28px;
+}
+ /* section 2 stert now*/
+.Download-area-and-sps-report-img{
+ max-width: 95%;
+ height: 710px;
+}
+.read-article{
+  width: 95%;
+}
+.report{
+  width: 95%;
+  height: 400px;
+}
+.left-download{
+   width: 95%;
+   font-size: 22px;
+}
+.Article{
+  width: 95%;
+}
+.button-area{
+ margin-top: 65px;
+  width: 300px;
+}
+.left-button-1{
+ padding: 8px 20px;
+ 
+}
+.right-button-1{
+ padding: 8px 5px;
+}
+/* section 3 start now*/
+.section-3{
+  width: 100%;
+  height: 770px;
+  
+}
+.section-3-major-contaner{
+  width: 95%;
+}
+.section-3-title-h2{
+  font-size: 20px;
+  width: 95%;
+}
+.section-3-contaner{
+  width: 95%;
+}
+.left-SPS-2020-DOBR{
+  width: 95%;
+}
+.right-SPS-2020-table{
+  width: 95%;
+}
+.left-top-title{
+ font-size: 16px;
+}
+.right-top-title{
+  font-size: 16px;
+}
+/* section 4 start now */
+.section-4{
+  position: relative;
+  width: 100%;
+  height: 600px;
+}
+.section-4-contaner{
+  width: 95%;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+}
+.left-section-4-box{
+  width: 98%;
+}
+ .sps-width-deal{
+  font-size: 27px;
+  width: 95%;
+ }
+/* section 5 start now */
+ .section-5{
+  width: 100%;
+  height: 700px;
+ }
+ .container-5{
+  width: 95%;
+  height: 550px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  justify-content: center;
+  align-items: center;
+ }
+ .nomber-1{
+  width: 200px;
+  height: 240px;
+ }
+ .last-sps-demo{
+  font-size: 16px;
+  
+  padding: 13px 27px;
+ margin-top: 40px;
+ }
+ html,body{
+    max-width: 100%;
+    overflow-x: hidden;
+ }
+}
